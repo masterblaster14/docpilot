@@ -1,0 +1,47 @@
+[project]
+name = "docpilot"
+version = "0.1.0"
+description = "Turn any documentation site into a private dev copilot in your terminal. Powered by the Anakin Scraper."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Gunjan Gupta" }]
+keywords = ["cli", "docs", "rag", "ollama", "anakin", "developer-tools"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Documentation",
+    "Topic :: Software Development :: Documentation",
+]
+dependencies = [
+    "typer>=0.12",
+    "rich>=13.7",
+    "requests>=2.31",
+    "numpy>=1.26",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "python-dotenv>=1.0",
+    "fastembed>=0.3",
+    "pyfiglet>=1.0",
+    "mcp>=1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/gunjangupta/docpilot"
+Repository = "https://github.com/gunjangupta/docpilot"
+Issues = "https://github.com/gunjangupta/docpilot/issues"
+
+[project.scripts]
+docpilot = "docpilot.cli:app"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["docpilot"]
